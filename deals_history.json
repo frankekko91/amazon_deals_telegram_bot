@@ -111,10 +111,10 @@
     "deal_id": "rapidapi_deals-v2_p1_B09B8X9RGM",
     "asin": "B09B8X9RGM",
     "title": "Echo Dot (modello 2022) | Altoparlante intelligente Wi-Fi e Bluetooth, suono pi\u00f9 potente e dinamico ",
-    "price_now": 39.99,
-    "timestamp": "2026-11-20T00:59:47.257312",
+    "price_now": 34.99,
+    "timestamp": "2026-12-16T07:32:37.887858",
     "price_prev": 39.99,
-    "posted": false
+    "posted": true
   },
   "rapidapi_deals-v2_p1_B0CFPLP3YL": {
     "deal_id": "rapidapi_deals-v2_p1_B0CFPLP3YL",
@@ -266,6 +266,42 @@
     "title": "LG OLED evo AI 65 Pollici, Serie G6S 2026 Smart TV 4K - OLED65G66LS | Base da Appoggio, Hyper Radian",
     "price_now": 1799.0,
     "timestamp": "2026-11-20T00:59:47.257912",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B0CCYPDLCQ": {
+    "deal_id": "rapidapi_deals-v2_p1_B0CCYPDLCQ",
+    "asin": "B0CCYPDLCQ",
+    "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
+    "price_now": 145.99,
+    "timestamp": "2026-12-16T07:32:37.888024",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B0H2FKQRNG": {
+    "deal_id": "rapidapi_deals-v2_p1_B0H2FKQRNG",
+    "asin": "B0H2FKQRNG",
+    "title": "DREAME L50 Ultra AE-A Robot Aspirapolvere e Lavapavimenti,Dotato di Sistema di Auto-Svuotamento e Au",
+    "price_now": 429.0,
+    "timestamp": "2026-12-16T07:32:37.888111",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B0H7R8YC44": {
+    "deal_id": "rapidapi_deals-v2_p1_B0H7R8YC44",
+    "asin": "B0H7R8YC44",
+    "title": "EA SPORTS FC 27 Edizione Standard PlayStation 5 | Disco | Videogiochi | Italiano",
+    "price_now": 37.99,
+    "timestamp": "2026-12-16T07:32:37.888193",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B0G4SHXZNZ": {
+    "deal_id": "rapidapi_deals-v2_p1_B0G4SHXZNZ",
+    "asin": "B0G4SHXZNZ",
+    "title": "Amazon Kindle da 16 GB (ultimo modello) - Ora pi\u00f9 sottile, leggero e veloce, schermo da 6\u201d, con pubb",
+    "price_now": 124.0,
+    "timestamp": "2026-12-16T07:32:37.888275",
     "price_prev": null,
     "posted": true
   }
