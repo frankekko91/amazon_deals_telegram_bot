@@ -71,15 +71,6 @@
     "price_prev": 39.99,
     "posted": true
   },
-  "rapidapi_deals-v2_p1_B0G6LGJW6D": {
-    "deal_id": "rapidapi_deals-v2_p1_B0G6LGJW6D",
-    "asin": "B0G6LGJW6D",
-    "title": "Nothing Headphone (a) Cuffie Wireless Over Ear con Cancellazione Attiva del Rumore, fino a 135h Auto",
-    "price_now": 99.0,
-    "timestamp": "2026-11-16T22:48:05.091120",
-    "price_prev": null,
-    "posted": true
-  },
   "rapidapi_deals-v2_p2_B09B94956P": {
     "deal_id": "rapidapi_deals-v2_p2_B09B94956P",
     "asin": "B09B94956P",
@@ -101,10 +92,10 @@
   "rapidapi_deals-v2_p1_B09B8X9RGM": {
     "deal_id": "rapidapi_deals-v2_p1_B09B8X9RGM",
     "asin": "B09B8X9RGM",
-    "title": "Echo Dot (modello 2022) | Altoparlante intelligente Wi-Fi e Bluetooth, suono pi\u00f9 potente e dinamico ",
+    "title": "Amazon Echo Dot (5\u00aa gen.), Antracite | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
-    "timestamp": "2026-12-16T07:32:37.887858",
-    "price_prev": 39.99,
+    "timestamp": "2026-12-16T22:48:52.839111",
+    "price_prev": 34.99,
     "posted": true
   },
   "rapidapi_deals-v2_p1_B0CFPLP3YL": {
@@ -265,7 +256,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-16T21:35:52.545968",
+    "timestamp": "2026-12-16T22:48:52.839669",
     "price_prev": 145.99,
     "posted": false
   },
@@ -301,7 +292,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-16T21:35:52.546257",
+    "timestamp": "2026-12-16T22:48:52.839822",
     "price_prev": 179.99,
     "posted": false
   },
@@ -347,6 +338,42 @@
     "title": "ESN Designer Whey Protein, Cioccolato, 1000 g | Fino a 23 g di proteine per porzione - prodotto in G",
     "price_now": 33.85,
     "timestamp": "2026-12-16T19:45:04.700742",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B0H7RCJKW9": {
+    "deal_id": "rapidapi_deals-v2_p1_B0H7RCJKW9",
+    "asin": "B0H7RCJKW9",
+    "title": "EA SPORTS FC 27 Edizione Standard PlayStation 4 | Disco |Videogiochi | Italiano",
+    "price_now": 37.99,
+    "timestamp": "2026-12-16T22:48:52.839315",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B0H44PLCP3": {
+    "deal_id": "rapidapi_deals-v2_p1_B0H44PLCP3",
+    "asin": "B0H44PLCP3",
+    "title": "Xiaomi TV 55 pollici 2026, 4K UHD Smart TV Fire OS8 HDR10 L55MB-FAVEU | Triple Tuner DVB-C/S/S2/T/T2",
+    "price_now": 379.0,
+    "timestamp": "2026-12-16T22:48:52.839498",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p2_B0H7R6M1RN": {
+    "deal_id": "rapidapi_deals-v2_p2_B0H7R6M1RN",
+    "asin": "B0H7R6M1RN",
+    "title": "EA SPORTS FC 27 Edizione Standard Nintendo Switch | Cartuccia fisica | Videogiochi | Italiano",
+    "price_now": 29.99,
+    "timestamp": "2026-12-16T22:48:53.995046",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p2_B0GQTFHB2N": {
+    "deal_id": "rapidapi_deals-v2_p2_B0GQTFHB2N",
+    "asin": "B0GQTFHB2N",
+    "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
+    "price_now": 299.0,
+    "timestamp": "2026-12-16T22:48:53.995725",
     "price_prev": null,
     "posted": true
   }
