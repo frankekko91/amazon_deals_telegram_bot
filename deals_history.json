@@ -56,9 +56,9 @@
   "rapidapi_deals-v2_p1_B0GSWYM8Q2": {
     "deal_id": "rapidapi_deals-v2_p1_B0GSWYM8Q2",
     "asin": "B0GSWYM8Q2",
-    "title": "DREAME X60 Pro Ultra Complete Robot Aspirapolvere, Aspiraz. 42.000 Pa | Bracci UltraExtend, Sistema ",
+    "title": "dreame X60 Pro Ultra Complete Robot Aspirapolvere, Aspiraz. 42.000 Pa | Bracci UltraExtend, Sistema ",
     "price_now": 1098.0,
-    "timestamp": "2026-11-19T21:16:29.521870",
+    "timestamp": "2026-12-16T08:52:42.015553",
     "price_prev": 1098.0,
     "posted": false
   },
@@ -274,9 +274,9 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-16T07:32:37.888024",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-16T08:52:42.014893",
+    "price_prev": 145.99,
+    "posted": false
   },
   "rapidapi_deals-v2_p1_B0H2FKQRNG": {
     "deal_id": "rapidapi_deals-v2_p1_B0H2FKQRNG",
@@ -292,9 +292,9 @@
     "asin": "B0H7R8YC44",
     "title": "EA SPORTS FC 27 Edizione Standard PlayStation 5 | Disco | Videogiochi | Italiano",
     "price_now": 37.99,
-    "timestamp": "2026-12-16T07:32:37.888193",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-16T08:52:42.015054",
+    "price_prev": 37.99,
+    "posted": false
   },
   "rapidapi_deals-v2_p1_B0G4SHXZNZ": {
     "deal_id": "rapidapi_deals-v2_p1_B0G4SHXZNZ",
@@ -302,6 +302,33 @@
     "title": "Amazon Kindle da 16 GB (ultimo modello) - Ora pi\u00f9 sottile, leggero e veloce, schermo da 6\u201d, con pubb",
     "price_now": 124.0,
     "timestamp": "2026-12-16T07:32:37.888275",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B0CCYNPK3L": {
+    "deal_id": "rapidapi_deals-v2_p1_B0CCYNPK3L",
+    "asin": "B0CCYNPK3L",
+    "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
+    "price_now": 179.99,
+    "timestamp": "2026-12-16T08:52:42.015197",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B0H94XNCT3": {
+    "deal_id": "rapidapi_deals-v2_p1_B0H94XNCT3",
+    "asin": "B0H94XNCT3",
+    "title": "ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa | OZMO ROLLER 3.0, Lavaggio auto",
+    "price_now": 399.0,
+    "timestamp": "2026-12-16T08:52:42.015428",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p5_B09B8X9RGM": {
+    "deal_id": "rapidapi_deals-v2_p5_B09B8X9RGM",
+    "asin": "B09B8X9RGM",
+    "title": "Amazon Echo Dot (5\u00aa gen.), Anthracite | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potent",
+    "price_now": 34.99,
+    "timestamp": "2026-12-16T08:52:45.891328",
     "price_prev": null,
     "posted": true
   }
