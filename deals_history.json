@@ -17,15 +17,6 @@
     "price_prev": 599.0,
     "posted": false
   },
-  "rapidapi_deals-v2_p1_B0G6LCC42J": {
-    "deal_id": "rapidapi_deals-v2_p1_B0G6LCC42J",
-    "asin": "B0G6LCC42J",
-    "title": "Nothing Headphone (a) Cuffie Wireless Over Ear con Cancellazione Attiva del Rumore, fino a 135h Auto",
-    "price_now": 99.0,
-    "timestamp": "2026-11-16T16:34:19.347285",
-    "price_prev": null,
-    "posted": true
-  },
   "rapidapi_deals-v2_p1_B0DJ3284BS": {
     "deal_id": "rapidapi_deals-v2_p1_B0DJ3284BS",
     "asin": "B0DJ3284BS",
@@ -92,11 +83,11 @@
   "rapidapi_deals-v2_p2_B09B94956P": {
     "deal_id": "rapidapi_deals-v2_p2_B09B94956P",
     "asin": "B09B94956P",
-    "title": "Echo Dot (modello 2022) | Altoparlante intelligente Wi-Fi e Bluetooth, suono pi\u00f9 potente e dinamico ",
-    "price_now": 39.99,
-    "timestamp": "2026-11-18T01:28:23.704121",
+    "title": "Amazon Echo Dot (5\u00aa gen.), Bianco ghiaccio | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 p",
+    "price_now": 34.99,
+    "timestamp": "2026-12-16T17:39:25.107169",
     "price_prev": 39.99,
-    "posted": false
+    "posted": true
   },
   "rapidapi_deals-v2_p3_B09B8X9RGM": {
     "deal_id": "rapidapi_deals-v2_p3_B09B8X9RGM",
@@ -274,7 +265,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-16T08:52:42.014893",
+    "timestamp": "2026-12-16T17:39:23.587294",
     "price_prev": 145.99,
     "posted": false
   },
@@ -292,7 +283,7 @@
     "asin": "B0H7R8YC44",
     "title": "EA SPORTS FC 27 Edizione Standard PlayStation 5 | Disco | Videogiochi | Italiano",
     "price_now": 37.99,
-    "timestamp": "2026-12-16T08:52:42.015054",
+    "timestamp": "2026-12-16T17:39:23.587128",
     "price_prev": 37.99,
     "posted": false
   },
@@ -301,18 +292,18 @@
     "asin": "B0G4SHXZNZ",
     "title": "Amazon Kindle da 16 GB (ultimo modello) - Ora pi\u00f9 sottile, leggero e veloce, schermo da 6\u201d, con pubb",
     "price_now": 124.0,
-    "timestamp": "2026-12-16T07:32:37.888275",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-16T17:39:23.587846",
+    "price_prev": 124.0,
+    "posted": false
   },
   "rapidapi_deals-v2_p1_B0CCYNPK3L": {
     "deal_id": "rapidapi_deals-v2_p1_B0CCYNPK3L",
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-16T08:52:42.015197",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-16T17:39:23.587623",
+    "price_prev": 179.99,
+    "posted": false
   },
   "rapidapi_deals-v2_p1_B0H94XNCT3": {
     "deal_id": "rapidapi_deals-v2_p1_B0H94XNCT3",
@@ -329,6 +320,15 @@
     "title": "Amazon Echo Dot (5\u00aa gen.), Anthracite | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potent",
     "price_now": 34.99,
     "timestamp": "2026-12-16T08:52:45.891328",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B005Q6CQZA": {
+    "deal_id": "rapidapi_deals-v2_p1_B005Q6CQZA",
+    "asin": "B005Q6CQZA",
+    "title": "ESN Designer Whey Protein, Fragola, 1000 g | Proteine in Polvere per lo Sviluppo e il Recupero Musco",
+    "price_now": 38.43,
+    "timestamp": "2026-12-16T17:39:23.587470",
     "price_prev": null,
     "posted": true
   }
