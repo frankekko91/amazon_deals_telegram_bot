@@ -98,15 +98,6 @@
     "price_prev": 34.99,
     "posted": false
   },
-  "rapidapi_deals-v2_p1_B0CFPLP3YL": {
-    "deal_id": "rapidapi_deals-v2_p1_B0CFPLP3YL",
-    "asin": "B0CFPLP3YL",
-    "title": "Amazon Kindle Paperwhite Signature Edition 32GB (modello 2024), luce frontale a regolazione automati",
-    "price_now": 159.99,
-    "timestamp": "2026-11-17T02:16:04.043465",
-    "price_prev": null,
-    "posted": true
-  },
   "rapidapi_deals-v2_p2_B0H8N499TP": {
     "deal_id": "rapidapi_deals-v2_p2_B0H8N499TP",
     "asin": "B0H8N499TP",
@@ -166,7 +157,7 @@
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-17T00:42:41.215198",
+    "timestamp": "2026-12-17T13:52:26.306682",
     "price_prev": 299.0,
     "posted": false
   },
@@ -256,7 +247,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-17T00:42:41.215019",
+    "timestamp": "2026-12-17T13:52:26.306124",
     "price_prev": 145.99,
     "posted": false
   },
@@ -292,7 +283,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-17T00:42:41.214856",
+    "timestamp": "2026-12-17T13:52:26.306325",
     "price_prev": 179.99,
     "posted": false
   },
@@ -301,9 +292,9 @@
     "asin": "B0H94XNCT3",
     "title": "ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa | OZMO ROLLER 3.0, Lavaggio auto",
     "price_now": 399.0,
-    "timestamp": "2026-12-16T08:52:42.015428",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-17T13:52:26.306792",
+    "price_prev": 399.0,
+    "posted": false
   },
   "rapidapi_deals-v2_p5_B09B8X9RGM": {
     "deal_id": "rapidapi_deals-v2_p5_B09B8X9RGM",
@@ -328,7 +319,7 @@
     "asin": "B0G4SM81G1",
     "title": "Amazon Kindle da 16 GB (ultimo modello) - Ora pi\u00f9 sottile, leggero e veloce, schermo da 6\u201d, con pubb",
     "price_now": 124.0,
-    "timestamp": "2026-12-17T00:42:41.215349",
+    "timestamp": "2026-12-17T13:52:26.306533",
     "price_prev": 124.0,
     "posted": false
   },
@@ -383,6 +374,15 @@
     "title": "Fanttik F2 Pro Mini Trapano Elettrico, 5 Velocit\u00e0, 55 Accessori | Motore magnetico, 5 velocit\u00e0 e hub",
     "price_now": 75.99,
     "timestamp": "2026-12-17T00:42:42.621620",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p4_B09B8RF4PY": {
+    "deal_id": "rapidapi_deals-v2_p4_B09B8RF4PY",
+    "asin": "B09B8RF4PY",
+    "title": "Amazon Echo Dot (5\u00aa gen.), Blu notte | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
+    "price_now": 34.99,
+    "timestamp": "2026-12-17T13:52:32.966605",
     "price_prev": null,
     "posted": true
   }
