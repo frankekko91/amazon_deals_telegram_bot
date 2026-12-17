@@ -125,15 +125,6 @@
     "price_prev": 299.99,
     "posted": false
   },
-  "rapidapi_deals-v2_p1_B0H4H2DC7H": {
-    "deal_id": "rapidapi_deals-v2_p1_B0H4H2DC7H",
-    "asin": "B0H4H2DC7H",
-    "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Purple, Batteria da 8340 mAh | Fotocamera OIS 50MP, HyperC",
-    "price_now": 379.9,
-    "timestamp": "2026-11-17T18:54:33.160352",
-    "price_prev": null,
-    "posted": true
-  },
   "rapidapi_deals-v2_p4_B0FS16B394": {
     "deal_id": "rapidapi_deals-v2_p4_B0FS16B394",
     "asin": "B0FS16B394",
@@ -157,7 +148,7 @@
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-17T18:15:41.070007",
+    "timestamp": "2026-12-17T20:05:51.342891",
     "price_prev": 299.0,
     "posted": false
   },
@@ -247,7 +238,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-17T18:15:41.069754",
+    "timestamp": "2026-12-17T20:05:51.342621",
     "price_prev": 145.99,
     "posted": false
   },
@@ -283,7 +274,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-17T18:15:41.069892",
+    "timestamp": "2026-12-17T20:05:51.342766",
     "price_prev": 179.99,
     "posted": false
   },
@@ -319,7 +310,7 @@
     "asin": "B0G4SM81G1",
     "title": "Amazon Kindle da 16 GB (ultimo modello) - Ora pi\u00f9 sottile, leggero e veloce, schermo da 6\u201d, con pubb",
     "price_now": 124.0,
-    "timestamp": "2026-12-17T16:13:05.242527",
+    "timestamp": "2026-12-17T20:05:51.343008",
     "price_prev": 124.0,
     "posted": false
   },
@@ -392,6 +383,24 @@
     "title": "Amazon Kindle da 16 GB (ultimo modello) - Ora pi\u00f9 sottile, leggero e veloce, schermo da 6\u201d, con pubb",
     "price_now": 124.0,
     "timestamp": "2026-12-17T18:15:42.619551",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p1_B09B8RF4PY": {
+    "deal_id": "rapidapi_deals-v2_p1_B09B8RF4PY",
+    "asin": "B09B8RF4PY",
+    "title": "Amazon Echo Dot (5\u00aa gen.), Blu notte | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
+    "price_now": 34.99,
+    "timestamp": "2026-12-17T20:05:51.342335",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p3_B0DJ3284BS": {
+    "deal_id": "rapidapi_deals-v2_p3_B0DJ3284BS",
+    "asin": "B0DJ3284BS",
+    "title": "roborock Saros 10R Robot Aspirapolvere Lavapavimenti 22.000Pa, 7,98 cm | Antigroviglio, Telaio Adapt",
+    "price_now": 499.99,
+    "timestamp": "2026-12-17T20:05:53.795175",
     "price_prev": null,
     "posted": true
   }
