@@ -94,9 +94,9 @@
     "asin": "B09B8X9RGM",
     "title": "Amazon Echo Dot (5\u00aa gen.), Antracite | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
-    "timestamp": "2026-12-16T22:48:52.839111",
+    "timestamp": "2026-12-17T00:42:41.214555",
     "price_prev": 34.99,
-    "posted": true
+    "posted": false
   },
   "rapidapi_deals-v2_p1_B0CFPLP3YL": {
     "deal_id": "rapidapi_deals-v2_p1_B0CFPLP3YL",
@@ -166,7 +166,7 @@
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-16T21:35:52.546532",
+    "timestamp": "2026-12-17T00:42:41.215198",
     "price_prev": 299.0,
     "posted": false
   },
@@ -256,7 +256,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-16T22:48:52.839669",
+    "timestamp": "2026-12-17T00:42:41.215019",
     "price_prev": 145.99,
     "posted": false
   },
@@ -292,7 +292,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-16T22:48:52.839822",
+    "timestamp": "2026-12-17T00:42:41.214856",
     "price_prev": 179.99,
     "posted": false
   },
@@ -328,9 +328,9 @@
     "asin": "B0G4SM81G1",
     "title": "Amazon Kindle da 16 GB (ultimo modello) - Ora pi\u00f9 sottile, leggero e veloce, schermo da 6\u201d, con pubb",
     "price_now": 124.0,
-    "timestamp": "2026-12-16T19:45:04.700553",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-17T00:42:41.215349",
+    "price_prev": 124.0,
+    "posted": false
   },
   "rapidapi_deals-v2_p1_B004U4WUFU": {
     "deal_id": "rapidapi_deals-v2_p1_B004U4WUFU",
@@ -374,6 +374,15 @@
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
     "timestamp": "2026-12-16T22:48:53.995725",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p2_B0DRXRH9DQ": {
+    "deal_id": "rapidapi_deals-v2_p2_B0DRXRH9DQ",
+    "asin": "B0DRXRH9DQ",
+    "title": "Fanttik F2 Pro Mini Trapano Elettrico, 5 Velocit\u00e0, 55 Accessori | Motore magnetico, 5 velocit\u00e0 e hub",
+    "price_now": 75.99,
+    "timestamp": "2026-12-17T00:42:42.621620",
     "price_prev": null,
     "posted": true
   }
