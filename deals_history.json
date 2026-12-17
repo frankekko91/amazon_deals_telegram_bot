@@ -22,7 +22,7 @@
     "asin": "B0DJ3284BS",
     "title": "roborock Saros 10R Robot Aspirapolvere Lavapavimenti 22.000Pa, 7,98 cm | Antigroviglio, Telaio Adapt",
     "price_now": 499.99,
-    "timestamp": "2026-12-17T16:13:05.242309",
+    "timestamp": "2026-12-17T18:15:41.070104",
     "price_prev": 499.99,
     "posted": false
   },
@@ -94,7 +94,7 @@
     "asin": "B09B8X9RGM",
     "title": "Amazon Echo Dot (5\u00aa gen.), Antracite | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
-    "timestamp": "2026-12-17T00:42:41.214555",
+    "timestamp": "2026-12-17T18:15:41.069478",
     "price_prev": 34.99,
     "posted": false
   },
@@ -157,7 +157,7 @@
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-17T16:13:05.242079",
+    "timestamp": "2026-12-17T18:15:41.070007",
     "price_prev": 299.0,
     "posted": false
   },
@@ -247,7 +247,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-17T16:13:05.241508",
+    "timestamp": "2026-12-17T18:15:41.069754",
     "price_prev": 145.99,
     "posted": false
   },
@@ -283,7 +283,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-17T16:13:05.241829",
+    "timestamp": "2026-12-17T18:15:41.069892",
     "price_prev": 179.99,
     "posted": false
   },
@@ -383,6 +383,15 @@
     "title": "Amazon Echo Dot (5\u00aa gen.), Blu notte | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
     "timestamp": "2026-12-17T13:52:32.966605",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p2_B0G4SM81G1": {
+    "deal_id": "rapidapi_deals-v2_p2_B0G4SM81G1",
+    "asin": "B0G4SM81G1",
+    "title": "Amazon Kindle da 16 GB (ultimo modello) - Ora pi\u00f9 sottile, leggero e veloce, schermo da 6\u201d, con pubb",
+    "price_now": 124.0,
+    "timestamp": "2026-12-17T18:15:42.619551",
     "price_prev": null,
     "posted": true
   }
