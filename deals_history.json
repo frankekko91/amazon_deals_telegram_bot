@@ -22,7 +22,7 @@
     "asin": "B0DJ3284BS",
     "title": "roborock Saros 10R Robot Aspirapolvere Lavapavimenti 22.000Pa, 7,98 cm | Antigroviglio, Telaio Adapt",
     "price_now": 499.99,
-    "timestamp": "2026-12-17T18:15:41.070104",
+    "timestamp": "2026-12-18T13:28:57.709227",
     "price_prev": 499.99,
     "posted": false
   },
@@ -94,7 +94,7 @@
     "asin": "B09B8X9RGM",
     "title": "Amazon Echo Dot (5\u00aa gen.), Antracite | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
-    "timestamp": "2026-12-17T18:15:41.069478",
+    "timestamp": "2026-12-18T13:28:57.708606",
     "price_prev": 34.99,
     "posted": false
   },
@@ -125,21 +125,12 @@
     "price_prev": 299.99,
     "posted": false
   },
-  "rapidapi_deals-v2_p5_B0GQTFHB2N": {
-    "deal_id": "rapidapi_deals-v2_p5_B0GQTFHB2N",
-    "asin": "B0GQTFHB2N",
-    "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
-    "price_now": 299.0,
-    "timestamp": "2026-11-17T23:13:16.397354",
-    "price_prev": null,
-    "posted": true
-  },
   "rapidapi_deals-v2_p1_B0GQTCDX17": {
     "deal_id": "rapidapi_deals-v2_p1_B0GQTCDX17",
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-17T22:38:40.972359",
+    "timestamp": "2026-12-18T13:28:57.709105",
     "price_prev": 299.0,
     "posted": false
   },
@@ -229,7 +220,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-17T22:38:40.971865",
+    "timestamp": "2026-12-18T13:28:57.708848",
     "price_prev": 145.99,
     "posted": false
   },
@@ -265,7 +256,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-17T22:38:40.972048",
+    "timestamp": "2026-12-18T13:28:57.708984",
     "price_prev": 179.99,
     "posted": false
   },
@@ -401,6 +392,15 @@
     "title": "Amazon Echo Dot (5\u00aa gen.), Blu notte | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
     "timestamp": "2026-12-17T22:38:43.181424",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p5_B0G4SM81G1": {
+    "deal_id": "rapidapi_deals-v2_p5_B0G4SM81G1",
+    "asin": "B0G4SM81G1",
+    "title": "Amazon Kindle (ultimo modello), Schermo da 6\", 16 GB, Viola Ube | Ora pi\u00f9 sottile, leggero e veloce,",
+    "price_now": 124.0,
+    "timestamp": "2026-12-18T13:29:03.920752",
     "price_prev": null,
     "posted": true
   }
