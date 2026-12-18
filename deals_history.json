@@ -26,15 +26,6 @@
     "price_prev": 499.99,
     "posted": false
   },
-  "rapidapi_deals-v2_p1_B0HBCD8SS5": {
-    "deal_id": "rapidapi_deals-v2_p1_B0HBCD8SS5",
-    "asin": "B0HBCD8SS5",
-    "title": "DREAME L60 Ultra CE Robot Aspira e Lava, 35.000 Pa, Spazzola Antigroviglio | Auto-pulizia Moci 100 \u2103",
-    "price_now": 499.0,
-    "timestamp": "2026-11-18T21:14:53.700236",
-    "price_prev": 499.0,
-    "posted": false
-  },
   "rapidapi_deals-v2_p1_B0H44KWKRS": {
     "deal_id": "rapidapi_deals-v2_p1_B0H44KWKRS",
     "asin": "B0H44KWKRS",
@@ -51,15 +42,6 @@
     "price_now": 1098.0,
     "timestamp": "2026-12-16T08:52:42.015553",
     "price_prev": 1098.0,
-    "posted": false
-  },
-  "rapidapi_deals-v2_p1_B0GQTFHB2N": {
-    "deal_id": "rapidapi_deals-v2_p1_B0GQTFHB2N",
-    "asin": "B0GQTFHB2N",
-    "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
-    "price_now": 299.0,
-    "timestamp": "2026-11-18T21:14:53.700062",
-    "price_prev": 299.0,
     "posted": false
   },
   "rapidapi_deals-v2_p2_B09B8X9RGM": {
@@ -98,15 +80,6 @@
     "price_prev": 34.99,
     "posted": false
   },
-  "rapidapi_deals-v2_p1_B0H83J9FWG": {
-    "deal_id": "rapidapi_deals-v2_p1_B0H83J9FWG",
-    "asin": "B0H83J9FWG",
-    "title": "roborock Saros 20 Flow Complete Robot Aspirapolvere Lavapavimenti con Rullo | 8,98cm, 36.000Pa, Supe",
-    "price_now": 799.0,
-    "timestamp": "2026-11-18T21:14:53.699880",
-    "price_prev": 799.0,
-    "posted": false
-  },
   "rapidapi_deals-v2_p1_B0GHN9DR1C": {
     "deal_id": "rapidapi_deals-v2_p1_B0GHN9DR1C",
     "asin": "B0GHN9DR1C",
@@ -121,7 +94,7 @@
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-18T20:12:43.997371",
+    "timestamp": "2026-12-18T22:36:51.637633",
     "price_prev": 299.0,
     "posted": false
   },
@@ -202,7 +175,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-18T20:12:43.997047",
+    "timestamp": "2026-12-18T22:36:51.637411",
     "price_prev": 145.99,
     "posted": false
   },
@@ -238,7 +211,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-18T20:12:43.997216",
+    "timestamp": "2026-12-18T22:36:51.637539",
     "price_prev": 179.99,
     "posted": false
   },
@@ -274,7 +247,7 @@
     "asin": "B0G4SM81G1",
     "title": "Amazon Kindle (ultimo modello), Schermo da 6\", 16 GB, Viola Ube | Ora pi\u00f9 sottile, leggero e veloce,",
     "price_now": 124.0,
-    "timestamp": "2026-12-18T18:00:23.130082",
+    "timestamp": "2026-12-18T22:36:51.637726",
     "price_prev": 124.0,
     "posted": false
   },
@@ -355,7 +328,7 @@
     "asin": "B09B8RF4PY",
     "title": "Amazon Echo Dot (5\u00aa gen.), Blu notte | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
-    "timestamp": "2026-12-18T20:12:43.996697",
+    "timestamp": "2026-12-18T22:36:51.637113",
     "price_prev": 34.99,
     "posted": false
   },
@@ -392,6 +365,15 @@
     "title": "ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa | OZMO ROLLER 3.0, Lavaggio auto",
     "price_now": 399.0,
     "timestamp": "2026-12-18T18:00:24.548538",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p2_B0DJ3284BS": {
+    "deal_id": "rapidapi_deals-v2_p2_B0DJ3284BS",
+    "asin": "B0DJ3284BS",
+    "title": "roborock Saros 10R Robot Aspirapolvere Lavapavimenti 22.000Pa, 7,98 cm | Antigroviglio, Telaio Adapt",
+    "price_now": 499.99,
+    "timestamp": "2026-12-18T22:36:53.125644",
     "price_prev": null,
     "posted": true
   }
