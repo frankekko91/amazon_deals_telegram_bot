@@ -98,15 +98,6 @@
     "price_prev": 34.99,
     "posted": false
   },
-  "rapidapi_deals-v2_p2_B0H8N499TP": {
-    "deal_id": "rapidapi_deals-v2_p2_B0H8N499TP",
-    "asin": "B0H8N499TP",
-    "title": "roborock Saros 20 Flow Complete Robot Aspirapolvere Lavapavimenti con Rullo | 8,98cm, 36.000Pa, Supe",
-    "price_now": 799.0,
-    "timestamp": "2026-11-18T16:01:16.038853",
-    "price_prev": 799.0,
-    "posted": false
-  },
   "rapidapi_deals-v2_p1_B0H83J9FWG": {
     "deal_id": "rapidapi_deals-v2_p1_B0H83J9FWG",
     "asin": "B0H83J9FWG",
@@ -130,7 +121,7 @@
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-18T16:01:16.006490",
+    "timestamp": "2026-12-18T18:00:23.129980",
     "price_prev": 299.0,
     "posted": false
   },
@@ -220,7 +211,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-18T16:01:16.006020",
+    "timestamp": "2026-12-18T18:00:23.129760",
     "price_prev": 145.99,
     "posted": false
   },
@@ -256,7 +247,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-18T16:01:16.006208",
+    "timestamp": "2026-12-18T18:00:23.129877",
     "price_prev": 179.99,
     "posted": false
   },
@@ -292,7 +283,7 @@
     "asin": "B0G4SM81G1",
     "title": "Amazon Kindle (ultimo modello), Schermo da 6\", 16 GB, Viola Ube | Ora pi\u00f9 sottile, leggero e veloce,",
     "price_now": 124.0,
-    "timestamp": "2026-12-18T16:01:16.006354",
+    "timestamp": "2026-12-18T18:00:23.130082",
     "price_prev": 124.0,
     "posted": false
   },
@@ -373,9 +364,9 @@
     "asin": "B09B8RF4PY",
     "title": "Amazon Echo Dot (5\u00aa gen.), Blu notte | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
-    "timestamp": "2026-12-17T20:05:51.342335",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-18T18:00:23.129450",
+    "price_prev": 34.99,
+    "posted": false
   },
   "rapidapi_deals-v2_p3_B0DJ3284BS": {
     "deal_id": "rapidapi_deals-v2_p3_B0DJ3284BS",
@@ -401,6 +392,15 @@
     "title": "Amazon Kindle (ultimo modello), Schermo da 6\", 16 GB, Viola Ube | Ora pi\u00f9 sottile, leggero e veloce,",
     "price_now": 124.0,
     "timestamp": "2026-12-18T13:29:03.920752",
+    "price_prev": null,
+    "posted": true
+  },
+  "rapidapi_deals-v2_p2_B0H94XNCT3": {
+    "deal_id": "rapidapi_deals-v2_p2_B0H94XNCT3",
+    "asin": "B0H94XNCT3",
+    "title": "ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa | OZMO ROLLER 3.0, Lavaggio auto",
+    "price_now": 399.0,
+    "timestamp": "2026-12-18T18:00:24.548538",
     "price_prev": null,
     "posted": true
   }
