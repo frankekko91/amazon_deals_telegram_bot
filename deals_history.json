@@ -1,13 +1,4 @@
 {
-  "rapidapi_deals-v2_p1_B0DJGCX6Q2": {
-    "deal_id": "rapidapi_deals-v2_p1_B0DJGCX6Q2",
-    "asin": "B0DJGCX6Q2",
-    "title": "Amazon Fire TV Stick HD (ultimo modello), TV gratuita e in diretta, telecomando vocale Alexa, alimen",
-    "price_now": 25.99,
-    "timestamp": "2026-11-18T22:44:44.251217",
-    "price_prev": 25.99,
-    "posted": false
-  },
   "rapidapi_deals-v2_p1_B0DPB7RN2L": {
     "deal_id": "rapidapi_deals-v2_p1_B0DPB7RN2L",
     "asin": "B0DPB7RN2L",
@@ -22,7 +13,7 @@
     "asin": "B0DJ3284BS",
     "title": "roborock Saros 10R Robot Aspirapolvere Lavapavimenti 22.000Pa, 7,98 cm | Antigroviglio, Telaio Adapt",
     "price_now": 499.99,
-    "timestamp": "2026-12-18T16:01:16.006608",
+    "timestamp": "2026-12-19T12:51:03.223693",
     "price_prev": 499.99,
     "posted": false
   },
@@ -94,36 +85,9 @@
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-18T22:36:51.637633",
+    "timestamp": "2026-12-19T12:51:03.224046",
     "price_prev": 299.0,
     "posted": false
-  },
-  "rapidapi_deals-v2_p1_B0H62DS4LY": {
-    "deal_id": "rapidapi_deals-v2_p1_B0H62DS4LY",
-    "asin": "B0H62DS4LY",
-    "title": "Google Pixel 11 Pro XL \u2013 Smartphone Android sbloccato - Grigio, 512GB | Con Gemini Intelligence, aut",
-    "price_now": 1199.0,
-    "timestamp": "2026-11-19T00:56:34.962305",
-    "price_prev": null,
-    "posted": true
-  },
-  "rapidapi_deals-v2_p1_B0FBGVTY3B": {
-    "deal_id": "rapidapi_deals-v2_p1_B0FBGVTY3B",
-    "asin": "B0FBGVTY3B",
-    "title": "OM SYSTEM OM-5 Mark II Fotocamera Micro 4/3 con Obiettivo 14-150mm II | Sensore Live MOS 20 MP, stab",
-    "price_now": 1305.0,
-    "timestamp": "2026-11-19T00:56:34.962453",
-    "price_prev": null,
-    "posted": true
-  },
-  "rapidapi_deals-v2_p1_B0GXZFVQ46": {
-    "deal_id": "rapidapi_deals-v2_p1_B0GXZFVQ46",
-    "asin": "B0GXZFVQ46",
-    "title": "XGIMI Elfin Flip 4K Proiettore Portatile, RGB Laser Triple, 1600 ISO Lumen | 4K UHD Nativo, Netflix ",
-    "price_now": 699.0,
-    "timestamp": "2026-11-19T00:56:34.962634",
-    "price_prev": null,
-    "posted": true
   },
   "rapidapi_deals-v2_p1_B0DPPLWYGX": {
     "deal_id": "rapidapi_deals-v2_p1_B0DPPLWYGX",
@@ -175,7 +139,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-18T22:36:51.637411",
+    "timestamp": "2026-12-19T12:51:03.223243",
     "price_prev": 145.99,
     "posted": false
   },
@@ -211,7 +175,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-18T22:36:51.637539",
+    "timestamp": "2026-12-19T12:51:03.223883",
     "price_prev": 179.99,
     "posted": false
   },
@@ -247,7 +211,7 @@
     "asin": "B0G4SM81G1",
     "title": "Amazon Kindle (ultimo modello), Schermo da 6\", 16 GB, Viola Ube | Ora pi\u00f9 sottile, leggero e veloce,",
     "price_now": 124.0,
-    "timestamp": "2026-12-18T22:36:51.637726",
+    "timestamp": "2026-12-19T12:51:03.223533",
     "price_prev": 124.0,
     "posted": false
   },
@@ -310,9 +274,9 @@
     "asin": "B09B8RF4PY",
     "title": "Amazon Echo Dot (5\u00aa gen.), Blu notte | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
-    "timestamp": "2026-12-17T13:52:32.966605",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-19T12:51:07.386331",
+    "price_prev": 34.99,
+    "posted": false
   },
   "rapidapi_deals-v2_p2_B0G4SM81G1": {
     "deal_id": "rapidapi_deals-v2_p2_B0G4SM81G1",
