@@ -13,7 +13,7 @@
     "asin": "B0DJ3284BS",
     "title": "roborock Saros 10R Robot Aspirapolvere Lavapavimenti 22.000Pa, 7,98 cm | Antigroviglio, Telaio Adapt",
     "price_now": 499.99,
-    "timestamp": "2026-12-19T15:19:16.574404",
+    "timestamp": "2026-12-19T17:29:50.220195",
     "price_prev": 499.99,
     "posted": false
   },
@@ -85,7 +85,7 @@
     "asin": "B0GQTCDX17",
     "title": "ECOVACS T50 PRO OMNI Gen3 Robot Aspirapolvere Lavapavimenti 25000 Pa | AIVI 3D 3.0, Lavaggio a 75 \u00b0C",
     "price_now": 299.0,
-    "timestamp": "2026-12-19T15:19:16.574637",
+    "timestamp": "2026-12-19T17:29:50.220026",
     "price_prev": 299.0,
     "posted": false
   },
@@ -97,24 +97,6 @@
     "timestamp": "2026-11-20T00:59:47.257646",
     "price_prev": 249.99,
     "posted": false
-  },
-  "rapidapi_deals-v2_p1_B0BF8NHH2P": {
-    "deal_id": "rapidapi_deals-v2_p1_B0BF8NHH2P",
-    "asin": "B0BF8NHH2P",
-    "title": "DualSense\u2122 Wireless Controller \u2013 Gray Camouflage",
-    "price_now": 53.84,
-    "timestamp": "2026-11-19T16:08:11.588763",
-    "price_prev": null,
-    "posted": true
-  },
-  "rapidapi_deals-v2_p1_B0GWMXZ4BZ": {
-    "deal_id": "rapidapi_deals-v2_p1_B0GWMXZ4BZ",
-    "asin": "B0GWMXZ4BZ",
-    "title": "LG OLED evo AI 65 Pollici, Serie G6 2026 Smart TV 4K - OLED65G64LW | Staffa a Muro Inclusa, Hyper Ra",
-    "price_now": 1799.0,
-    "timestamp": "2026-11-19T16:08:11.589280",
-    "price_prev": null,
-    "posted": true
   },
   "rapidapi_deals-v2_p1_B09NLH8PMY": {
     "deal_id": "rapidapi_deals-v2_p1_B09NLH8PMY",
@@ -139,7 +121,7 @@
     "asin": "B0CCYPDLCQ",
     "title": "ghd Gold, Piastra Professionale 26 mm, spina EU, tutti i tipi di capelli",
     "price_now": 145.99,
-    "timestamp": "2026-12-19T15:19:16.573547",
+    "timestamp": "2026-12-19T17:29:50.219846",
     "price_prev": 145.99,
     "posted": false
   },
@@ -175,7 +157,7 @@
     "asin": "B0CCYNPK3L",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technolog",
     "price_now": 179.99,
-    "timestamp": "2026-12-19T15:19:16.574104",
+    "timestamp": "2026-12-19T17:29:50.219639",
     "price_prev": 179.99,
     "posted": false
   },
@@ -211,7 +193,7 @@
     "asin": "B0G4SM81G1",
     "title": "Amazon Kindle (ultimo modello), Schermo da 6\", 16 GB, Viola Ube | Ora pi\u00f9 sottile, leggero e veloce,",
     "price_now": 124.0,
-    "timestamp": "2026-12-19T12:51:03.223533",
+    "timestamp": "2026-12-19T17:29:50.220356",
     "price_prev": 124.0,
     "posted": false
   },
@@ -346,8 +328,8 @@
     "asin": "B09B8RF4PY",
     "title": "Amazon Echo Dot (5\u00aa gen.), Blu notte | Altoparlante Bluetooth intelligente, Wi-Fi, Suono pi\u00f9 potente",
     "price_now": 34.99,
-    "timestamp": "2026-12-19T15:19:18.545854",
-    "price_prev": null,
-    "posted": true
+    "timestamp": "2026-12-19T17:29:51.887017",
+    "price_prev": 34.99,
+    "posted": false
   }
 }
